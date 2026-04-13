@@ -70,7 +70,7 @@ petForm.addEventListener("submit", (e) => {
     <h5 class="card-title">${newPet.id} - ${newPet.name}</h5>
     <h6 class="card-subtitle mb-2 text-body-secondary">${newPet.ownerName}</h6>
     <p class="card-text">${newPet.species} - ${newPet.breed}</p>
-    <button onclick="selectAndCompare(event, ${newPet.id - 1})" class="selectBtn btn btn-info">Select</button>
+    <button onclick="selectAndCompare(event, ${newPet.id - 1})" class="selectBtn btn btn-info">Compare Owner</button>
     </div>
   </div>`;
 
